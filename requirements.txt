@@ -2,5 +2,9 @@ streamlit
 pandas
 numpy
 scikit-learn
-matplotlib
 joblib
+nltk
+spacy
+matplotlib
+seaborn
+Pillow
